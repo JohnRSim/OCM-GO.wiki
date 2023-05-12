@@ -1,4 +1,3 @@
-# Installation
 
 Double click on the OCM-GO installer 
 - this will install and launch the OCM-GO App
