@@ -2,6 +2,8 @@
 1. Double click on the OCM-GO installer 
 - this will install and launch the OCM-GO App
 
+---
+
 You can find the installation folder here:
 
 _C:\Users\<user>\AppData\Local\Programs\ocm-go_
